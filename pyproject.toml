@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-lora-range-loader"
+description = "ComfyUI custom node: load a LoRA from current selection and automatically advance current within a first/last filename range."
+version = "1.0.0"
+license = { file = "LICENSE.txt" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/esp-dev/comfyui-lora-range-loader"
+
+[tool.comfy]
+PublisherId = "szymonj"
+DisplayName = "comfyui-lora-range-loader"
+Icon = "https://raw.githubusercontent.com/esp-dev/comfyui-lora-range-loader/main/comfyui-lora-range-loader-icon-256.png"
