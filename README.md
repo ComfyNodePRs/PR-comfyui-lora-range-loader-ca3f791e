@@ -1,5 +1,7 @@
 # comfyui-lora-range-loader (ComfyUI)
 
+![LoRA Range Loader icon](comfyui-lora-range-loader-icon-256.png)
+
 Custom node for ComfyUI that loads a LoRA like the core `LoraLoaderModelOnly`, but adds a filename range sweep workflow for testing many LoRA checkpoints from the same training run.
 
 ## What this node does
@@ -73,7 +75,7 @@ No additional Python dependencies are needed.
 
 ## Included files
 
-- [__init__.py](__init__.py) - backend node definition
+- [`__init__.py`](__init__.py) - backend node definition
 - [web/lora_range_loader.js](web/lora_range_loader.js) - frontend logic that advances `current`
 
 ## Notes for publishing
